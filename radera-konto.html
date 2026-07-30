@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Radera konto — Dagar Borta</title>
+    <meta
+      name="description"
+      content="Så raderar du ditt konto i appen Dagar Borta."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="brand"><a href="./">Dagar Borta</a></p>
+        <h1>Radera konto</h1>
+        <p class="lede">
+          Så tar du bort ditt Dagar Borta-konto permanent. Det går bara via
+          appen när du är inloggad.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="card">
+        <h2>Steg i appen</h2>
+        <ol>
+          <li>Öppna <strong>Dagar Borta</strong> och logga in om du inte
+            redan är inloggad.</li>
+          <li>Gå till <strong>Inställningar</strong> (kugghjul på hemskärmen).</li>
+          <li>Scrolla längst ner till avsnittet
+            <strong>Radera konto</strong>.</li>
+          <li>Tryck på <strong>Radera mitt konto</strong>.</li>
+          <li>Läs varningen och tryck <strong>Fortsätt</strong> i dialogen
+            «Radera konto?».</li>
+          <li>Skriv <strong>RADERA</strong> i bekräftelsefältet och tryck
+            <strong>Radera konto</strong>.</li>
+        </ol>
+        <p class="muted">
+          Avbryt när som helst med <strong>Avbryt</strong> innan du bekräftat
+          med ordet RADERA.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Vad som raderas</h2>
+        <p>
+          Kontot raderas permanent. Det går inte att ångra. Både på enheten och
+          i molnet tas bland annat bort:
+        </p>
+        <ul>
+          <li>Resor och synkad resehistorik</li>
+          <li>Kontoprofil och inloggningsuppgifter</li>
+          <li>In-app-inkorg</li>
+          <li>Dokumentdatum (pass, id-kort, visum)</li>
+          <li>Socialförsäkringsprofil («Din situation»)</li>
+          <li>GPS-landscache, Plus-cache och övriga lokala kontouppgifter</li>
+        </ul>
+        <p class="muted">
+          Anonyma analyshändelser (hashat id, utan e-post eller resor) kan
+          finnas kvar i aggregerad form. Prenumerationer på Dagar Borta Plus
+          hanteras av Google Play eller App Store — avsluta dem där vid behov.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Om något går fel</h2>
+        <ul>
+          <li>
+            <strong>Molndata kunde inte raderas:</strong> kontrollera
+            nätverket och försök igen. Lokala data och kontot lämnas orörda
+            tills molnraderingen lyckas.
+          </li>
+          <li>
+            <strong>Kräver ny inloggning:</strong> av säkerhetsskäl kan
+            Firebase kräva att du loggat in nyligen. Logga ut, logga in igen
+            och upprepa raderingen. Om molndata redan är borta men kontot
+            finns kvar kan lokala data ligga kvar på enheten tills raderingen
+            slutförs.
+          </li>
+        </ul>
+        <p class="notice warning">
+          Det finns ingen webbaserad radering — använd flödet ovan i appen.
+          Mer om personuppgifter finns i
+          <a href="integritetspolicy.html">integritetspolicyn</a>
+          (samma text som under Inställningar → Om appen → Integritetspolicy).
+        </p>
+      </section>
+
+      <nav class="site-nav wrap" style="padding: 0; max-width: none; margin: 1.5rem 0 0" aria-label="Relaterade sidor">
+        <a href="./">Startsida</a>
+        <a href="integritetspolicy.html">Integritetspolicy</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <p>© Dagar Borta · GitHub Pages</p>
+    </footer>
+  </body>
+</html>

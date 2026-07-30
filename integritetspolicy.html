@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Integritetspolicy — Dagar Borta</title>
+    <meta
+      name="description"
+      content="Integritetspolicy för appen Dagar Borta — samma text som i appen."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="brand"><a href="./">Dagar Borta</a></p>
+        <h1>Integritetspolicy</h1>
+        <p class="lede">
+          Den här policyn beskriver vilken information Dagar Borta samlar in
+          och varför. Vi håller språket enkelt — inget mer än vad som behövs
+          för att appen ska fungera.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <article class="card legal">
+        <p class="intro muted">
+          Texten nedan är densamma som i appen (Inställningar → Om appen →
+          Integritetspolicy). Du kan också läsa den där när du är inloggad,
+          och vid registrering måste du godkänna den innan kontot skapas.
+        </p>
+
+        <h2>Vilken data vi samlar in</h2>
+        <p>
+• Konto: e-post, visningsnamn och inloggning via Firebase Authentication (e-post/lösenord eller Google).
+• Resor: land, datum, om du hade fordon med dig och valfri kommentar.
+• Dokumentbevakning: utgångsdatum för pass, id-kort och visum (inga dokumentnummer, foton eller skanningar) — sparas endast lokalt.
+• Inställningar: till exempel påminnelser, dagmål, fordons-tak, tema, GPS-val och vilka varningsmoduler som är på — sparas lokalt på enheten.
+• Socialförsäkringsprofil: dina val om bosättningsland, arbetsland och situation — sparas endast lokalt och synkas aldrig.
+• Enhetstoken för pushnotiser (FCM) när du tillåter notiser.
+• Plats: när du aktiverat Automatisk GPS (Dagar Borta Plus) läser appen din ungefärliga position omkring var 30:e minut — även när appen är stängd — för att avgöra land och eventuellt starta, byta eller avsluta en resa efter två timmar i samma land. Råa koordinater sparas inte; endast det härledda landet och resehistoriken behålls.
+• Produktstatistik: anonyma händelser (t.ex. appöppning och inställningsögonblick) med hashat användar-id — utan e-post, namn, resor eller platskoordinater.
+• Feedback: när du skickar feedback sparas typ, titel och meddelande du skrivit, plus appversion/plattform, kontots e-post och användar-id — som ett GitHub-ärende för support.
+        </p>
+
+        <h2>Varför vi använder uppgifterna</h2>
+        <p>
+• Köra appen och synka dina resor mellan enhet och konto.
+• Visa dagar, mål, fordonsreferens och vägledning utifrån data du matat in.
+• Skicka påminnelser om dagmål, fordonsdagar och dokument (lokala notiser och, om du tillåter det, push via FCM).
+• Automatiskt starta, byta eller avsluta resor när Automatisk GPS är på (Dagar Borta Plus) — efter två timmar i samma land, med en lokal notis när något ändras.
+• Exportera PDF eller CSV (Dagar Borta Plus) från data du redan lagrat — du väljer själv var filen delas.
+• Ta emot och hantera feedback du skickar via appen.
+• Förstå hur appen används i stort (anonym produktstatistik) och hitta krascher (Crashlytics).
+        </p>
+
+        <h2>Vad som synkas till molnet</h2>
+        <p>
+När du är inloggad synkas:
+• Resor (land, datum, fordon, kommentar).
+• Kontoprofil (e-post, visningsnamn) och FCM-token.
+• Plus-status (prenumeration eller beviljad åtkomst).
+• In-app-inkorg (t.ex. meddelande när Plus beviljas).
+
+Feedback du skickar skapas som GitHub-ärende (utanför Firestore). Inställningar, dokumentdatum, socialförsäkringsprofil, varningsval och GPS-landscache synkas inte — de ligger kvar på enheten tills du raderar dem eller raderar kontot.
+        </p>
+
+        <h2>Firebase och molntjänster</h2>
+        <p>
+Appen använder Google Firebase:
+• Authentication — inloggning och konto.
+• Cloud Firestore — synk av resor, profil, FCM-token, Plus-status och inkorg kopplat till ditt användar-id.
+• Cloud Functions — Plus-köp/beviljande, anonym produktstatistik och feedback till GitHub.
+• Cloud Messaging (FCM) — pushnotiser till din enhet.
+• Crashlytics — kraschrapportering så vi kan hitta och fixa fel. Skickar teknisk information om krascher (t.ex. enhetsmodell och var i appen felet uppstod), men inga resor, namn eller annat personligt innehåll.
+
+Köpen av Dagar Borta Plus hanteras av Google Play eller App Store. Vi lagrar inte kortuppgifter; servern kan spara en hashad köptoken för att bekräfta prenumerationen.
+
+Data i Firestore når bara ditt konto enligt våra säkerhetsregler (administratörer kan se kontouppgifter för support och Plus-hantering). Feedback-ärenden i GitHub syns för dem som har åtkomst till projektets repository. Lokal data ligger kvar på enheten tills du raderar den.
+        </p>
+
+        <h2>Platsdata</h2>
+        <p>
+När Automatisk GPS är på (Dagar Borta Plus) och du gett platsåtkomst alltid, kollar appen din position ungefär var 30:e minut i bakgrunden (Android WorkManager / iOS bakgrundsuppgifter). Operativsystemet kan förskjuta tidpunkten något för att spara batteri.
+
+Appen startar, byter eller avslutar en resa först när du varit i samma land i två timmar — så korta landbyten under till exempel en flygresa inte ska skapa felaktiga resor. Du kan alltid redigera eller ta bort resan manuellt. Stäng av Automatisk GPS eller återkalla platsbehörighet när som helst.
+        </p>
+
+        <h2>Dina val och rättigheter</h2>
+        <p>
+• Stäng av Automatisk GPS, påminnelser, varningsmoduler eller push i Inställningar och i systemets appbehörigheter.
+• Logga ut när som helst under Inställningar.
+• Radera konto (Inställningar → Radera konto) tar bort ditt konto permanent — resor, profil, inkorg, dokumentdatum, socialförsäkringsprofil, GPS-landscache, Plus-cache och inloggningsuppgifter, både på enheten och i molnet. Det går inte att ångra. Anonyma analyshändelser (hashat id, utan e-post eller resor) kan finnas kvar i aggregerad form.
+• Av säkerhetsskäl kan Firebase kräva att du loggat in nyligen för att slutföra kontoraderingen. Logga i så fall ut och in igen, och upprepa raderingen.
+
+Senast uppdaterad: juli 2026.
+        </p>
+
+        <nav class="site-nav" aria-label="Relaterade sidor">
+          <a href="./">Startsida</a>
+          <a href="radera-konto.html">Radera konto</a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>© Dagar Borta · GitHub Pages</p>
+    </footer>
+  </body>
+</html>
